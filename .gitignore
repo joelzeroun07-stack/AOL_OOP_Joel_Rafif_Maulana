@@ -1,0 +1,9 @@
+# Compiled Java class files
+TokGym/bin/
+*.class
+
+# SQLite runtime database files
+TokGym/database/*.db
+TokGym/database/*.db-journal
+TokGym/database/*.db-wal
+TokGym/database/*.db-shm
